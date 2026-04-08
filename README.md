@@ -4,4 +4,4 @@ Many people use vibe coding but there are risks of Slopsquatting attack. This is
 quick use:
 ```python package_validator.py --file test_packages.py```
 
-to-do: test the script
+
